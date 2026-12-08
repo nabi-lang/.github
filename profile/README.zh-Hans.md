@@ -56,10 +56,16 @@ nabi new hello && cd hello && nabi run   # Hello, world!
 |---|---|
 | [json](https://github.com/nabi-lang/json) | JSON：值树、严格解析器、写出器、`#[derive(Json)]`、JSON Pointer |
 | [toml](https://github.com/nabi-lang/toml) | TOML 1.1.0：值树、解析器与写出器、`#[derive(Toml)]` |
+| [yaml](https://github.com/nabi-lang/yaml) | YAML 1.2：值树、解析器和写出器、`#[derive(Yaml)]` |
 | [csv](https://github.com/nabi-lang/csv) | 流式 CSV 读写器、`#[derive(Csv)]` |
 | [markdown](https://github.com/nabi-lang/markdown) | Markdown 转 HTML：CommonMark 及 GitHub 扩展 |
 | [regex](https://github.com/nabi-lang/regex) | 线性时间正则表达式，默认支持 Unicode |
 | [http](https://github.com/nabi-lang/http) | HTTP/1.1 与 HTTP/2 客户端和服务器，明文或 TLS 1.3 |
+| [cli](https://github.com/nabi-lang/cli) | 命令行参数解析：子命令、自动生成的帮助、说明该怎么写的错误 |
+| [log](https://github.com/nabi-lang/log) | 分级的结构化日志：可插拔的输出目标、环境变量过滤 |
+| [compress](https://github.com/nabi-lang/compress) | DEFLATE、zlib 和 gzip，一次性或流式处理；Zstandard 解码器 |
+| [uuid](https://github.com/nabi-lang/uuid) | UUID：随机的 v4、按时间排序的 v7、基于名称的 v5，解析与格式化 |
+| [sqlite](https://github.com/nabi-lang/sqlite) | 内置库的 SQLite：语句、类型化的行、事务 |
 | [linalg](https://github.com/nabi-lang/linalg) | 稠密线性代数：乘积、分解、特征值问题 |
 | [sparse](https://github.com/nabi-lang/sparse) | 稀疏矩阵、Krylov 求解器、稀疏 Cholesky 与 LU |
 | [autodiff](https://github.com/nabi-lang/autodiff) | 自动微分：前向、超对偶、Taylor 与反向模式 |

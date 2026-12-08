@@ -56,10 +56,16 @@ The official packages. They come with the toolchain, so code that uses one needs
 |---|---|
 | [json](https://github.com/nabi-lang/json) | JSON: a value tree, a strict parser, writers, `#[derive(Json)]`, JSON Pointer |
 | [toml](https://github.com/nabi-lang/toml) | TOML 1.1.0: a value tree, parser and writer, `#[derive(Toml)]` |
+| [yaml](https://github.com/nabi-lang/yaml) | YAML 1.2: a value tree, parser and writer, `#[derive(Yaml)]` |
 | [csv](https://github.com/nabi-lang/csv) | Streaming CSV reader and writer, `#[derive(Csv)]` |
 | [markdown](https://github.com/nabi-lang/markdown) | Markdown to HTML: CommonMark plus GitHub extensions |
 | [regex](https://github.com/nabi-lang/regex) | Regular expressions in linear time, Unicode by default |
 | [http](https://github.com/nabi-lang/http) | HTTP/1.1 and HTTP/2 client and server, over plaintext or TLS 1.3 |
+| [cli](https://github.com/nabi-lang/cli) | Command-line parsing: subcommands, generated help, errors that say what to write |
+| [log](https://github.com/nabi-lang/log) | Leveled, structured logging with pluggable sinks and an env filter |
+| [compress](https://github.com/nabi-lang/compress) | DEFLATE, zlib and gzip, one-shot and streaming; a Zstandard decoder |
+| [uuid](https://github.com/nabi-lang/uuid) | UUIDs: random v4, time-ordered v7, name-based v5; parsing and formatting |
+| [sqlite](https://github.com/nabi-lang/sqlite) | SQLite with the library built in: statements, typed rows, transactions |
 | [linalg](https://github.com/nabi-lang/linalg) | Dense linear algebra: products, factorizations, eigenproblems |
 | [sparse](https://github.com/nabi-lang/sparse) | Sparse matrices, Krylov solvers, sparse Cholesky and LU |
 | [autodiff](https://github.com/nabi-lang/autodiff) | Automatic differentiation: forward, hyper-dual, Taylor and reverse mode |

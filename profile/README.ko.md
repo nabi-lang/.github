@@ -56,10 +56,16 @@ nabi new hello && cd hello && nabi run   # Hello, world!
 |---|---|
 | [json](https://github.com/nabi-lang/json) | JSON: 값 트리, 엄격한 파서, 출력기, `#[derive(Json)]`, JSON Pointer |
 | [toml](https://github.com/nabi-lang/toml) | TOML 1.1.0: 값 트리, 파서와 출력기, `#[derive(Toml)]` |
+| [yaml](https://github.com/nabi-lang/yaml) | YAML 1.2: 값 트리, 파서와 출력기, `#[derive(Yaml)]` |
 | [csv](https://github.com/nabi-lang/csv) | 스트리밍 CSV 리더와 라이터, `#[derive(Csv)]` |
 | [markdown](https://github.com/nabi-lang/markdown) | Markdown을 HTML로: CommonMark와 GitHub 확장 |
 | [regex](https://github.com/nabi-lang/regex) | 선형 시간 정규 표현식, 기본으로 유니코드 |
 | [http](https://github.com/nabi-lang/http) | HTTP/1.1, HTTP/2 클라이언트와 서버, 평문 또는 TLS 1.3 |
+| [cli](https://github.com/nabi-lang/cli) | 명령줄 인자 파싱: 하위 명령, 자동 생성되는 도움말, 무엇을 써야 하는지 알려 주는 오류 |
+| [log](https://github.com/nabi-lang/log) | 레벨별 구조화 로깅: 교체할 수 있는 출력 대상, 환경 변수 필터 |
+| [compress](https://github.com/nabi-lang/compress) | DEFLATE, zlib, gzip: 한 번에 또는 스트리밍으로, Zstandard 디코더 |
+| [uuid](https://github.com/nabi-lang/uuid) | UUID: 무작위 v4, 시간 순 v7, 이름 기반 v5, 파싱과 서식 |
+| [sqlite](https://github.com/nabi-lang/sqlite) | 라이브러리가 함께 빌드되는 SQLite: 문장, 타입 있는 행, 트랜잭션 |
 | [linalg](https://github.com/nabi-lang/linalg) | 밀집 선형대수: 곱, 분해, 고윳값 문제 |
 | [sparse](https://github.com/nabi-lang/sparse) | 희소 행렬, 크릴로프 솔버, 희소 촐레스키와 LU |
 | [autodiff](https://github.com/nabi-lang/autodiff) | 자동 미분: 전진, 하이퍼 듀얼, 테일러, 후진 모드 |

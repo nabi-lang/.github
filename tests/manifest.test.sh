@@ -13,7 +13,7 @@ eq "$(manifest_expand "{editor_version}" "$(manifest_vars 0.2.1 "" '{"editor_ver
 
 t_case "component lookup"
 eq "$(manifest_component "$m" docs | jq -r .repo)" nabi-lang/docs
-eq "$(manifest_ids "$m" package | tr '\n' ' ')" "json toml http markdown regex linalg sparse autodiff special signal units spatial csv table stats optimize interpolate ode plot nabi-syntax "
+eq "$(manifest_ids "$m" package | tr '\n' ' ')" "json toml http markdown regex linalg sparse autodiff special signal units spatial csv table stats optimize interpolate ode plot cli log compress uuid sqlite yaml nabi-syntax "
 
 t_case "the manifest passes offline"
 sh "$c" "$m" > /dev/null || fail "offline check"
