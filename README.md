@@ -15,23 +15,23 @@
 
 ## What is here
 
-| Path | What |
-|---|---|
-| `profile/README.md` | The org profile page |
-| `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `SUPPORT.md` | The org's default community health files; a repository's own copy wins |
-| `GOVERNANCE.md`, `TRADEMARK.md` | How decisions are made; use of the Nabi name and logo |
-| `.github/ISSUE_TEMPLATE/`, `.github/PULL_REQUEST_TEMPLATE.md` | Default templates for a repository without its own |
-| `.github/workflows/reusable-content.yml`, `reusable-deploy.yml` | Reusable workflows of the content repos and sites |
-| `.github/workflows/reusable-package.yml` | Reusable test workflow of the package repos |
-| `.github/workflows/reusable-dco.yml` | Reusable DCO sign-off check, called by every repository's CI |
-| `.github/workflows/ci.yml` | This repository's own CI |
-| `labels.json`, `lib/labels.sh` | The issue labels of every repository, and the script that applies them |
-| `release/pipeline.json` | The manifest: every component a Nabi release reaches, and what each one receives |
-| `release/pipeline.schema.json` | Its JSON Schema (`schema: 1`) |
-| `actions/<verb-object>/action.yml` | Composite actions (below) |
-| `lib/*.sh` | The shell the actions run (and `lib/publish-order.sh`, below); every GitHub API call goes through `lib/gh.sh`, every retry through `lib/retry.sh` |
-| `tests/` | Hermetic tests of `lib/`, with fake `gh` and `curl` in `tests/shim/` |
-| `rulesets/*.json` | The rulesets of the repositories (below) |
+| Path                                                                 | What                                                                                                                                              |
+| -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `profile/README.md`                                                  | The org profile page                                                                                                                              |
+| `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `SUPPORT.md` | The org's default community health files; a repository's own copy wins                                                                            |
+| `GOVERNANCE.md`, `TRADEMARK.md`                                      | How decisions are made; use of the Nabi name and logo                                                                                             |
+| `.github/ISSUE_TEMPLATE/`, `.github/PULL_REQUEST_TEMPLATE.md`        | Default templates for a repository without its own                                                                                                |
+| `.github/workflows/reusable-content.yml`, `reusable-deploy.yml`      | Reusable workflows of the content repos and sites                                                                                                 |
+| `.github/workflows/reusable-package.yml`                             | Reusable test workflow of the package repos                                                                                                       |
+| `.github/workflows/reusable-dco.yml`                                 | Reusable DCO sign-off check, called by every repository's CI                                                                                      |
+| `.github/workflows/ci.yml`                                           | This repository's own CI                                                                                                                          |
+| `labels.json`, `lib/labels.sh`                                       | The issue labels of every repository, and the script that applies them                                                                            |
+| `release/pipeline.json`                                              | The manifest: every component a Nabi release reaches, and what each one receives                                                                  |
+| `release/pipeline.schema.json`                                       | Its JSON Schema (`schema: 1`)                                                                                                                     |
+| `actions/<verb-object>/action.yml`                                   | Composite actions (below)                                                                                                                         |
+| `lib/*.sh`                                                           | The shell the actions run (and `lib/publish-order.sh`, below); every GitHub API call goes through `lib/gh.sh`, every retry through `lib/retry.sh` |
+| `tests/`                                                             | Hermetic tests of `lib/`, with fake `gh` and `curl` in `tests/shim/`                                                                              |
+| `rulesets/*.json`                                                    | The rulesets of the repositories (below)                                                                                                          |
 
 ## Versioning
 
@@ -70,14 +70,14 @@ from `RUNNER_ARCH` (or the registry), since an emulated x64 Git Bash on arm64 sa
 `lib/toolchain.sh` also installs the x86_64 FreeBSD archive. Puts `bin` on `PATH` and sets
 `NABI_HOME`.
 
-| Input | Default | |
-|---|---|---|
-| `version` | | A toolchain pin: `0.2` (the newest final 0.2.x), `0.2.1` (exactly), `0.3.0-rc.1`, `latest` |
-| `pin` | | Path of a `nabi.nabion`; installs what its `toolchain:` pin accepts |
-| `candidate-run` | | A run id of `nabi-lang/nabi`; installs this host's archive from its `dist-*` artifacts (needs `actions: read`) |
-| `home` | `~/.nabi` | `NABI_HOME` |
-| `attest` | `true` | Verify the build attestation (release installs only) |
-| `repo` | `nabi-lang/nabi` | The toolchain repository |
+| Input           | Default          |                                                                                                                |
+| --------------- | ---------------- | -------------------------------------------------------------------------------------------------------------- |
+| `version`       |                  | A toolchain pin: `0.2` (the newest final 0.2.x), `0.2.1` (exactly), `0.3.0-rc.1`, `latest`                     |
+| `pin`           |                  | Path of a `nabi.nabion`; installs what its `toolchain:` pin accepts                                            |
+| `candidate-run` |                  | A run id of `nabi-lang/nabi`; installs this host's archive from its `dist-*` artifacts (needs `actions: read`) |
+| `home`          | `~/.nabi`        | `NABI_HOME`                                                                                                    |
+| `attest`        | `true`           | Verify the build attestation (release installs only)                                                           |
+| `repo`          | `nabi-lang/nabi` | The toolchain repository                                                                                       |
 
 Give exactly one of `version`, `pin`, `candidate-run`. Outputs: `version` (e.g. `0.2.1`), `bin`.
 Permissions: `contents: read`.
@@ -117,9 +117,9 @@ no input for either.
 Clones every `Dep::path("../<repo>")` of a package from this org into `../<repo>` beside the
 checkout, then their own path dependencies. A directory that is already there is kept.
 
-| Input | Default | |
-|---|---|---|
-| `dir` | `.` | The package directory |
+| Input  | Default                      |                                        |
+| ------ | ---------------------------- | -------------------------------------- |
+| `dir`  | `.`                          | The package directory                  |
 | `base` | `https://github.com/<owner>` | Where the repositories are cloned from |
 
 No outputs. Permissions: none (public repositories).
@@ -130,15 +130,15 @@ Polls until a check passes or its budget runs out, with a fresh query on every U
 answers from the origin. With `component`, runs every `health[]` entry of that manifest
 component, placeholders expanded.
 
-| Input | Default | |
-|---|---|---|
-| `component` | | A manifest id; needs `version` |
-| `version` | | Fills `{version}` and `{series}` |
-| `pinned` | resolved | Fills `{pinned}`; by default the newest release the component's pin accepts |
-| `vars` | | More values as JSON, e.g. `{"editor_version": "0.2.1"}` |
-| `manifest` | this version's | Path of a manifest |
-| `url`, `expect`, `budget` | `budget: 60` | One check instead of a component |
-| `interval` | `60` | Seconds between tries |
+| Input                     | Default        |                                                                             |
+| ------------------------- | -------------- | --------------------------------------------------------------------------- |
+| `component`               |                | A manifest id; needs `version`                                              |
+| `version`                 |                | Fills `{version}` and `{series}`                                            |
+| `pinned`                  | resolved       | Fills `{pinned}`; by default the newest release the component's pin accepts |
+| `vars`                    |                | More values as JSON, e.g. `{"editor_version": "0.2.1"}`                     |
+| `manifest`                | this version's | Path of a manifest                                                          |
+| `url`, `expect`, `budget` | `budget: 60`   | One check instead of a component                                            |
+| `interval`                | `60`           | Seconds between tries                                                       |
 
 What `expect` means depends on the URL:
 
@@ -157,13 +157,13 @@ No outputs; the step fails with the last reason. Permissions: `contents: read`.
 One issue per title, kept in step with a check: opened on the first red, commented on while red,
 closed on the first green. An open issue with the same title and first label is reused.
 
-| Input | Default | |
-|---|---|---|
-| `title` | required | The alarm's identity |
-| `ok` | required | `true` or `false` |
-| `body` | required | What happened, with links |
-| `labels` | `alarm` | Labels of a new issue; the first narrows the search |
-| `repo` | this repo | |
+| Input    | Default   |                                                     |
+| -------- | --------- | --------------------------------------------------- |
+| `title`  | required  | The alarm's identity                                |
+| `ok`     | required  | `true` or `false`                                   |
+| `body`   | required  | What happened, with links                           |
+| `labels` | `alarm`   | Labels of a new issue; the first narrows the search |
+| `repo`   | this repo |                                                     |
 
 Outputs: `issue`, `action` (`opened`, `updated`, `closed`, `none`). Permissions: `issues: write`.
 
@@ -172,11 +172,11 @@ Outputs: `issue`, `action` (`opened`, `updated`, `closed`, `none`). Permissions:
 Mints a token of the `nabi-lang-release` App for named repositories and permissions, through
 `actions/create-github-app-token` (SHA-pinned). The token is revoked when the job ends.
 
-| Input | |
-|---|---|
+| Input                   |                                                                                                          |
+| ----------------------- | -------------------------------------------------------------------------------------------------------- |
 | `app-id`, `private-key` | The App's ID (or client ID) and key, from the environment secrets `RELEASE_APP_ID` and `RELEASE_APP_KEY` |
-| `repositories` | `nabi, docs` or `nabi-lang/nabi`; required, so no token covers the whole org |
-| `permissions` | `contents:write, pull-requests:write`; required |
+| `repositories`          | `nabi, docs` or `nabi-lang/nabi`; required, so no token covers the whole org                             |
+| `permissions`           | `contents:write, pull-requests:write`; required                                                          |
 
 Allowed permissions: `contents`, `pull-requests`, `issues`, `actions`, `statuses` (read or
 write), `administration` and `metadata` (read). `workflows` is refused: the App never writes
@@ -189,13 +189,13 @@ Reads or updates the release record (`record: 1`), a JSON block in the release i
 the markers is left alone. The record is evidence and a cache, never the authority: re-observe
 GitHub before acting on it.
 
-| Input | Default | |
-|---|---|---|
-| `issue` | | The release issue |
-| `title` | | Without `issue`: reuse the open issue with this title, or open it |
-| `labels` | `release` | Labels of a new issue |
-| `patch` | | A JSON object merged in (objects deeply, arrays replaced, `events` appended); empty reads |
-| `repo` | this repo | |
+| Input    | Default   |                                                                                           |
+| -------- | --------- | ----------------------------------------------------------------------------------------- |
+| `issue`  |           | The release issue                                                                         |
+| `title`  |           | Without `issue`: reuse the open issue with this title, or open it                         |
+| `labels` | `release` | Labels of a new issue                                                                     |
+| `patch`  |           | A JSON object merged in (objects deeply, arrays replaced, `events` appended); empty reads |
+| `repo`   | this repo |                                                                                           |
 
 A patch is refused when its `state` goes back, when it marks a release `ABANDONED` at or after
 `TAGGED` (that version is burned) or `SUPERSEDED` before it, or when the record is already final
@@ -277,11 +277,11 @@ merge.
 
 ## Rulesets
 
-| File | Applies to | Rules |
-|---|---|---|
-| `rulesets/main.json` | the default branch | no deletion, no force push, linear history, changes by pull request only (squash), `CI gate` green (from GitHub Actions), merge queue (squash, all green) |
-| `rulesets/release-branches.json` | `release/*`, `rehearse/*` | only bypass actors create or delete them; no force push, linear history |
-| `rulesets/release-tags.json` | `v*` tags | never moved or deleted |
+| File                             | Applies to                | Rules                                                                                                                                                     |
+| -------------------------------- | ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `rulesets/main.json`             | the default branch        | no deletion, no force push, linear history, changes by pull request only (squash), `CI gate` green (from GitHub Actions), merge queue (squash, all green) |
+| `rulesets/release-branches.json` | `release/*`, `rehearse/*` | only bypass actors create or delete them; no force push, linear history                                                                                   |
+| `rulesets/release-tags.json`     | `v*` tags                 | never moved or deleted                                                                                                                                    |
 
 They match nabi's `docs/releasing.md`. Before applying `main.json` and
 `release-branches.json`, add the `nabi-lang-release` App as a bypass actor,

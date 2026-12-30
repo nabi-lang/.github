@@ -52,34 +52,34 @@ nabi new hello && cd hello && nabi run   # Hello, world!
 
 官方包。它们随工具链提供，使用它们的代码无需 `nabi add`；[packages.nabi-lang.org](https://packages.nabi-lang.org) 上的其他包用 `nabi add <name>` 添加。
 
-| 包 | |
-|---|---|
-| [json](https://github.com/nabi-lang/json) | JSON：值树、严格解析器、写出器、`#[derive(Json)]`、JSON Pointer |
-| [toml](https://github.com/nabi-lang/toml) | TOML 1.1.0：值树、解析器与写出器、`#[derive(Toml)]` |
-| [yaml](https://github.com/nabi-lang/yaml) | YAML 1.2：值树、解析器和写出器、`#[derive(Yaml)]` |
-| [csv](https://github.com/nabi-lang/csv) | 流式 CSV 读写器、`#[derive(Csv)]` |
-| [markdown](https://github.com/nabi-lang/markdown) | Markdown 转 HTML：CommonMark 及 GitHub 扩展 |
-| [regex](https://github.com/nabi-lang/regex) | 线性时间正则表达式，默认支持 Unicode |
-| [http](https://github.com/nabi-lang/http) | HTTP/1.1 与 HTTP/2 客户端和服务器，明文或 TLS 1.3 |
-| [cli](https://github.com/nabi-lang/cli) | 命令行参数解析：子命令、自动生成的帮助、说明该怎么写的错误 |
-| [log](https://github.com/nabi-lang/log) | 分级的结构化日志：可插拔的输出目标、环境变量过滤 |
-| [compress](https://github.com/nabi-lang/compress) | DEFLATE、zlib 和 gzip，一次性或流式处理；Zstandard 解码器 |
-| [uuid](https://github.com/nabi-lang/uuid) | UUID：随机的 v4、按时间排序的 v7、基于名称的 v5，解析与格式化 |
-| [sqlite](https://github.com/nabi-lang/sqlite) | 内置库的 SQLite：语句、类型化的行、事务 |
-| [linalg](https://github.com/nabi-lang/linalg) | 稠密线性代数：乘积、分解、特征值问题 |
-| [sparse](https://github.com/nabi-lang/sparse) | 稀疏矩阵、Krylov 求解器、稀疏 Cholesky 与 LU |
-| [autodiff](https://github.com/nabi-lang/autodiff) | 自动微分：前向、超对偶、Taylor 与反向模式 |
-| [special](https://github.com/nabi-lang/special) | 特殊函数：Gamma、Bessel、Zeta、椭圆函数等 |
-| [stats](https://github.com/nabi-lang/stats) | 统计：描述统计、分布、检验、回归 |
-| [optimize](https://github.com/nabi-lang/optimize) | 优化：最小化、约束、最小二乘、求根 |
-| [interpolate](https://github.com/nabi-lang/interpolate) | 插值、样条、平滑与数值积分 |
-| [ode](https://github.com/nabi-lang/ode) | 微分方程：自适应、刚性、辛及边值求解器 |
-| [signal](https://github.com/nabi-lang/signal) | 信号处理：FFT、滤波器、频谱、重采样 |
-| [table](https://github.com/nabi-lang/table) | 列式表格：CSV、JSON lines、Arrow 与 Parquet 读写、分组、连接 |
-| [plot](https://github.com/nabi-lang/plot) | 科学绘图：输出 SVG、PNG 和终端 |
-| [units](https://github.com/nabi-lang/units) | 编译期检查单位的物理量 |
-| [spatial](https://github.com/nabi-lang/spatial) | 游戏与图形数学：向量、四元数、矩阵、形状 |
-| [nabi-syntax](https://github.com/nabi-lang/nabi-syntax) | Nabi 与 NABION 分词器及 HTML 高亮器 |
+| 包                                                      |                                                                 |
+| ------------------------------------------------------- | --------------------------------------------------------------- |
+| [json](https://github.com/nabi-lang/json)               | JSON：值树、严格解析器、写出器、`#[derive(Json)]`、JSON Pointer |
+| [toml](https://github.com/nabi-lang/toml)               | TOML 1.1.0：值树、解析器与写出器、`#[derive(Toml)]`             |
+| [yaml](https://github.com/nabi-lang/yaml)               | YAML 1.2：值树、解析器和写出器、`#[derive(Yaml)]`               |
+| [csv](https://github.com/nabi-lang/csv)                 | 流式 CSV 读写器、`#[derive(Csv)]`                               |
+| [markdown](https://github.com/nabi-lang/markdown)       | Markdown 转 HTML：CommonMark 及 GitHub 扩展                     |
+| [regex](https://github.com/nabi-lang/regex)             | 线性时间正则表达式，默认支持 Unicode                            |
+| [http](https://github.com/nabi-lang/http)               | HTTP/1.1 与 HTTP/2 客户端和服务器，明文或 TLS 1.3               |
+| [cli](https://github.com/nabi-lang/cli)                 | 命令行参数解析：子命令、自动生成的帮助、说明该怎么写的错误      |
+| [log](https://github.com/nabi-lang/log)                 | 分级的结构化日志：可插拔的输出目标、环境变量过滤                |
+| [compress](https://github.com/nabi-lang/compress)       | DEFLATE、zlib 和 gzip，一次性或流式处理；Zstandard 解码器       |
+| [uuid](https://github.com/nabi-lang/uuid)               | UUID：随机的 v4、按时间排序的 v7、基于名称的 v5，解析与格式化   |
+| [sqlite](https://github.com/nabi-lang/sqlite)           | 内置库的 SQLite：语句、类型化的行、事务                         |
+| [linalg](https://github.com/nabi-lang/linalg)           | 稠密线性代数：乘积、分解、特征值问题                            |
+| [sparse](https://github.com/nabi-lang/sparse)           | 稀疏矩阵、Krylov 求解器、稀疏 Cholesky 与 LU                    |
+| [autodiff](https://github.com/nabi-lang/autodiff)       | 自动微分：前向、超对偶、Taylor 与反向模式                       |
+| [special](https://github.com/nabi-lang/special)         | 特殊函数：Gamma、Bessel、Zeta、椭圆函数等                       |
+| [stats](https://github.com/nabi-lang/stats)             | 统计：描述统计、分布、检验、回归                                |
+| [optimize](https://github.com/nabi-lang/optimize)       | 优化：最小化、约束、最小二乘、求根                              |
+| [interpolate](https://github.com/nabi-lang/interpolate) | 插值、样条、平滑与数值积分                                      |
+| [ode](https://github.com/nabi-lang/ode)                 | 微分方程：自适应、刚性、辛及边值求解器                          |
+| [signal](https://github.com/nabi-lang/signal)           | 信号处理：FFT、滤波器、频谱、重采样                             |
+| [table](https://github.com/nabi-lang/table)             | 列式表格：CSV、JSON lines、Arrow 与 Parquet 读写、分组、连接    |
+| [plot](https://github.com/nabi-lang/plot)               | 科学绘图：输出 SVG、PNG 和终端                                  |
+| [units](https://github.com/nabi-lang/units)             | 编译期检查单位的物理量                                          |
+| [spatial](https://github.com/nabi-lang/spatial)         | 游戏与图形数学：向量、四元数、矩阵、形状                        |
+| [nabi-syntax](https://github.com/nabi-lang/nabi-syntax) | Nabi 与 NABION 分词器及 HTML 高亮器                             |
 
 ## 参与贡献
 
