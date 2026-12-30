@@ -25,17 +25,17 @@ wanted` means a maintainer would welcome a pull request.
 
 ## Where things are
 
-| Repository | What |
-|---|---|
-| [nabi](https://github.com/nabi-lang/nabi) | Compiler, runtime, standard library, `nabi` tool, `nabils` |
-| [spec](https://github.com/nabi-lang/spec) | The language and standard library specification (English, Korean, Simplified and Traditional Chinese) |
-| [docs](https://github.com/nabi-lang/docs) | The guide, examples and error pages (English, Korean, Simplified and Traditional Chinese) |
-| [www](https://github.com/nabi-lang/www) | The pages of nabi-lang.org |
-| [nabi-syntax](https://github.com/nabi-lang/nabi-syntax) | TextMate and tree-sitter grammars |
-| [nabi.vscode](https://github.com/nabi-lang/nabi.vscode), [nabi.zed](https://github.com/nabi-lang/nabi.zed), [nabi.vim](https://github.com/nabi-lang/nabi.vim) | Editor support |
-| [json](https://github.com/nabi-lang/json), [http](https://github.com/nabi-lang/http), ... | The official packages, one repository each (see the [profile](profile/README.md)) |
-| [nabi-lang.org](https://github.com/nabi-lang/nabi-lang.org), [packages.nabi-lang.org](https://github.com/nabi-lang/packages.nabi-lang.org), [playground.nabi-lang.org](https://github.com/nabi-lang/playground.nabi-lang.org), [web](https://github.com/nabi-lang/web) | The sites and their shared kit |
-| [.github](https://github.com/nabi-lang/.github) | Shared workflows, actions, labels, rulesets, these policies |
+| Repository                                                                                                                                                                                                                                                             | What                                                                                                  |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| [nabi](https://github.com/nabi-lang/nabi)                                                                                                                                                                                                                              | Compiler, runtime, standard library, `nabi` tool, `nabils`                                            |
+| [spec](https://github.com/nabi-lang/spec)                                                                                                                                                                                                                              | The language and standard library specification (English, Korean, Simplified and Traditional Chinese) |
+| [docs](https://github.com/nabi-lang/docs)                                                                                                                                                                                                                              | The guide, examples and error pages (English, Korean, Simplified and Traditional Chinese)             |
+| [www](https://github.com/nabi-lang/www)                                                                                                                                                                                                                                | The pages of nabi-lang.org                                                                            |
+| [nabi-syntax](https://github.com/nabi-lang/nabi-syntax)                                                                                                                                                                                                                | TextMate and tree-sitter grammars                                                                     |
+| [nabi.vscode](https://github.com/nabi-lang/nabi.vscode), [nabi.zed](https://github.com/nabi-lang/nabi.zed), [nabi.vim](https://github.com/nabi-lang/nabi.vim)                                                                                                          | Editor support                                                                                        |
+| [json](https://github.com/nabi-lang/json), [http](https://github.com/nabi-lang/http), ...                                                                                                                                                                              | The official packages, one repository each (see the [profile](profile/README.md))                     |
+| [nabi-lang.org](https://github.com/nabi-lang/nabi-lang.org), [packages.nabi-lang.org](https://github.com/nabi-lang/packages.nabi-lang.org), [playground.nabi-lang.org](https://github.com/nabi-lang/playground.nabi-lang.org), [web](https://github.com/nabi-lang/web) | The sites and their shared kit                                                                        |
+| [.github](https://github.com/nabi-lang/.github)                                                                                                                                                                                                                        | Shared workflows, actions, labels, rulesets, these policies                                           |
 
 ## Pull requests
 

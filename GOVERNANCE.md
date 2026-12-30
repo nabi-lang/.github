@@ -55,18 +55,18 @@ Review is routed by the `CODEOWNERS` file of each repository to these
 teams of the nabi-lang organization. Today the BDFL is the only member of
 each; contributors are added as they take on an area.
 
-| Team | Scope |
-|---|---|
-| `@nabi-lang/nabi` | Everything in nabi not covered below |
-| `@nabi-lang/nabi-compiler` | `nabic`, the C compiler, the linker, the end-to-end corpus |
-| `@nabi-lang/nabi-runtime` | The runtime and its collector |
-| `@nabi-lang/nabi-stdlib` | `core`, `std`, `bare` |
-| `@nabi-lang/nabi-tooling` | `nabi`, `nabils`, the REPL, the installers |
-| `@nabi-lang/nabi-infra` | CI, release pipeline, targets, Nix; the `.github` repository |
-| `@nabi-lang/docs` | docs, spec, www |
-| `@nabi-lang/web` | The sites, the web kit, the package registry and its index |
-| `@nabi-lang/editors` | nabi-syntax and the editor extensions |
-| `@nabi-lang/packages` | The official packages |
+| Team                       | Scope                                                        |
+| -------------------------- | ------------------------------------------------------------ |
+| `@nabi-lang/nabi`          | Everything in nabi not covered below                         |
+| `@nabi-lang/nabi-compiler` | `nabic`, the C compiler, the linker, the end-to-end corpus   |
+| `@nabi-lang/nabi-runtime`  | The runtime and its collector                                |
+| `@nabi-lang/nabi-stdlib`   | `core`, `std`, `bare`                                        |
+| `@nabi-lang/nabi-tooling`  | `nabi`, `nabils`, the REPL, the installers                   |
+| `@nabi-lang/nabi-infra`    | CI, release pipeline, targets, Nix; the `.github` repository |
+| `@nabi-lang/docs`          | docs, spec, www                                              |
+| `@nabi-lang/web`           | The sites, the web kit, the package registry and its index   |
+| `@nabi-lang/editors`       | nabi-syntax and the editor extensions                        |
+| `@nabi-lang/packages`      | The official packages                                        |
 
 A team member reviews and merges pull requests in the team's scope, triages
 its issues, and takes part in its design discussions. Membership is by
